@@ -1,0 +1,103 @@
+id: applications
+label: Applications
+icon: Rocket
+layer: applications
+items:
+  - id: llm-chatbot
+    label: LLM Chatbot App
+    description: End-user conversational AI application
+    icon: MessageCircle
+    colorToken: nim
+    defaultWidth: 180
+    defaultHeight: 80
+    tags: [application, llm, chatbot]
+    metadata:
+      framework: ""
+      replicas: "2"
+
+  - id: rag-pipeline
+    label: RAG Pipeline
+    description: Retrieval-Augmented Generation pipeline
+    icon: Search
+    colorToken: inference
+    defaultWidth: 190
+    defaultHeight: 80
+    tags: [rag, retrieval, llm, application]
+    metadata:
+      chunkSize: "512"
+      topK: "5"
+
+  - id: inference-deployment
+    label: Inference Deployment
+    description: Model serving deployment (production)
+    icon: Rocket
+    colorToken: inference
+    defaultWidth: 190
+    defaultHeight: 80
+    tags: [inference, deployment, production]
+    metadata:
+      replicas: "3"
+      scalingMode: HPA
+      targetGPU: ""
+
+  - id: fine-tuning-job
+    label: Fine-Tuning Job
+    description: LoRA / QLoRA model fine-tuning workload
+    icon: Wand2
+    colorToken: gpu
+    defaultWidth: 190
+    defaultHeight: 80
+    tags: [fine-tuning, lora, training, gpu]
+    metadata:
+      baseModel: ""
+      method: LoRA
+      gpuRequest: "8"
+
+  - id: data-pipeline
+    label: Data Pipeline
+    description: Data ingestion and preprocessing pipeline
+    icon: GitMerge
+    colorToken: default
+    defaultWidth: 190
+    defaultHeight: 80
+    tags: [data, pipeline, etl]
+    metadata:
+      framework: Apache Spark
+      workers: "4"
+
+  - id: model-registry
+    label: Model Registry
+    description: ML model versioning and artifact store
+    icon: Library
+    colorToken: default
+    defaultWidth: 180
+    defaultHeight: 75
+    tags: [mlflow, model, registry, versioning]
+    metadata:
+      provider: MLflow
+      version: ""
+
+  - id: frontend-app
+    label: Frontend App
+    description: Web frontend served to end users
+    icon: Monitor
+    colorToken: default
+    defaultWidth: 170
+    defaultHeight: 75
+    tags: [frontend, web, application]
+    metadata:
+      framework: React
+      replicas: "2"
+
+  - id: api-service
+    label: API Service
+    description: Backend API microservice
+    icon: Plug
+    colorToken: k8s
+    defaultWidth: 170
+    defaultHeight: 75
+    tags: [api, microservice, backend]
+    metadata:
+      language: Python
+      replicas: "2"
+      port: "8080"

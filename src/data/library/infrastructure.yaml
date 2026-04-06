@@ -1,0 +1,125 @@
+id: infrastructure
+label: Infrastructure
+icon: Server
+layer: infrastructure
+items:
+  - id: gpu-h100
+    label: GPU Node — H100
+    description: NVIDIA H100 SXM5 GPU node (80GB HBM3)
+    icon: Cpu
+    colorToken: gpu
+    defaultWidth: 200
+    defaultHeight: 90
+    tags: [gpu, compute, h100]
+    metadata:
+      gpuModel: H100
+      gpuCount: "8"
+      nodeCount: "1"
+      interconnect: NVLink/InfiniBand
+      memory: 80GB HBM3
+
+  - id: gpu-a100
+    label: GPU Node — A100
+    description: NVIDIA A100 SXM4 GPU node (80GB HBM2e)
+    icon: Cpu
+    colorToken: gpu
+    defaultWidth: 200
+    defaultHeight: 90
+    tags: [gpu, compute, a100]
+    metadata:
+      gpuModel: A100
+      gpuCount: "8"
+      nodeCount: "1"
+      interconnect: NVLink/InfiniBand
+      memory: 80GB HBM2e
+
+  - id: gpu-l40s
+    label: GPU Node — L40S
+    description: NVIDIA L40S PCIe GPU node (48GB GDDR6)
+    icon: Cpu
+    colorToken: gpu
+    defaultWidth: 200
+    defaultHeight: 90
+    tags: [gpu, compute, l40s]
+    metadata:
+      gpuModel: L40S
+      gpuCount: "8"
+      nodeCount: "1"
+      interconnect: PCIe
+      memory: 48GB GDDR6
+
+  - id: gpu-h200
+    label: GPU Node — H200
+    description: NVIDIA H200 SXM5 GPU node (141GB HBM3e)
+    icon: Cpu
+    colorToken: gpu
+    defaultWidth: 200
+    defaultHeight: 90
+    tags: [gpu, compute, h200]
+    metadata:
+      gpuModel: H200
+      gpuCount: "8"
+      nodeCount: "1"
+      interconnect: NVLink/InfiniBand
+      memory: 141GB HBM3e
+
+  - id: infiniband-fabric
+    label: InfiniBand Fabric
+    description: NVIDIA Quantum InfiniBand switch fabric
+    icon: Network
+    colorToken: network
+    defaultWidth: 220
+    defaultHeight: 70
+    tags: [network, infiniband, fabric]
+    metadata:
+      bandwidth: 400Gb/s
+      topology: Fat-Tree
+      vendor: NVIDIA Quantum-2
+
+  - id: ethernet-switch
+    label: Ethernet Switch
+    description: High-speed Ethernet switching fabric
+    icon: Router
+    colorToken: network
+    defaultWidth: 180
+    defaultHeight: 70
+    tags: [network, ethernet]
+    metadata:
+      speed: 100GbE
+      vendor: ""
+
+  - id: bluefield-dpu
+    label: BlueField DPU
+    description: NVIDIA BlueField-3 Data Processing Unit
+    icon: Shield
+    colorToken: security
+    defaultWidth: 180
+    defaultHeight: 80
+    tags: [dpf, dpu, bluefield, network]
+    metadata:
+      model: BlueField-3
+      dpuCount: "2"
+
+  - id: bare-metal-server
+    label: Bare Metal Server
+    description: CPU-only compute node
+    icon: Server
+    colorToken: default
+    defaultWidth: 180
+    defaultHeight: 80
+    tags: [server, compute, cpu]
+    metadata:
+      cpuModel: ""
+      ramGB: "512"
+
+  - id: storage-array
+    label: Storage Array
+    description: Shared persistent storage backend
+    icon: Database
+    colorToken: storage
+    defaultWidth: 180
+    defaultHeight: 80
+    tags: [storage, nfs, ceph]
+    metadata:
+      type: NFS
+      capacityTB: "100"

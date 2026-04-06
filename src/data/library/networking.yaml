@@ -1,0 +1,74 @@
+id: networking
+label: Networking
+icon: Network
+layer: infrastructure
+items:
+  - id: rdma-fabric
+    label: RDMA Fabric
+    description: Remote Direct Memory Access network for GPU-to-GPU
+    icon: Workflow
+    colorToken: network
+    defaultWidth: 200
+    defaultHeight: 80
+    tags: [rdma, network, gpu, fabric]
+    metadata:
+      type: RoCEv2
+      bandwidth: 400Gb/s
+
+  - id: sriov-vf
+    label: SR-IOV VF
+    description: Single Root I/O Virtualization Virtual Function
+    icon: SplitSquareHorizontal
+    colorToken: network
+    defaultWidth: 170
+    defaultHeight: 75
+    tags: [sriov, network, virtualization]
+    metadata:
+      numVFs: "16"
+
+  - id: load-balancer
+    label: Load Balancer
+    description: External load balancer (MetalLB / cloud LB)
+    icon: Scale
+    colorToken: network
+    defaultWidth: 180
+    defaultHeight: 75
+    tags: [load-balancer, networking]
+    metadata:
+      type: MetalLB
+      ipPool: ""
+
+  - id: service-mesh
+    label: Service Mesh
+    description: Kubernetes service mesh (Istio / Linkerd)
+    icon: Share2
+    colorToken: network
+    defaultWidth: 180
+    defaultHeight: 75
+    tags: [service-mesh, istio, linkerd]
+    metadata:
+      provider: Istio
+      mtls: "true"
+
+  - id: dns
+    label: CoreDNS
+    description: Kubernetes cluster DNS
+    icon: Globe
+    colorToken: network
+    defaultWidth: 160
+    defaultHeight: 70
+    tags: [dns, coredns, networking]
+    metadata:
+      version: ""
+
+  - id: api-gateway
+    label: API Gateway
+    description: External API gateway / reverse proxy
+    icon: ArrowRightLeft
+    colorToken: network
+    defaultWidth: 180
+    defaultHeight: 80
+    tags: [api, gateway, proxy]
+    metadata:
+      provider: Kong
+      rateLimiting: "true"

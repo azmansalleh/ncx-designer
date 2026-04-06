@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-nvidia-green: #76b900;
+    --color-canvas-bg: #0a0a0a;
+    --color-node-gpu: #76b900;
+    --color-node-k8s: #0099ff;
+    --color-node-network: #6060ff;
+    --color-node-storage: #ffcc00;
+    --color-node-monitoring: #ff4488;
+    --color-node-nim: #aa00ff;
+    --color-node-security: #ff6600;
+    --color-node-inference: #00ccaa;
+    --color-node-default: #555566;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    background: var(--color-canvas-bg);
+    color: #e2e8f0;
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: #111; }
+  ::-webkit-scrollbar-thumb { background: #333; border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: #555; }
+}
+
+/* Toolbar button */
+.toolbar-btn {
+  @apply p-1.5 rounded text-gray-500 hover:text-gray-200 hover:bg-white/5 transition-colors cursor-pointer flex items-center justify-center;
+}
+
+/* Inspector / form primitives */
+.inspector-input {
+  @apply w-full bg-white/5 border border-white/10 rounded text-[11px] px-2 py-1.5 text-gray-300 focus:outline-none focus:border-[#76b900]/50 transition-colors;
+}
+select.inspector-input {
+  @apply appearance-none cursor-pointer;
+}
+.field-label {
+  @apply text-[10px] uppercase tracking-wider text-gray-600 font-semibold;
+}
+
+/* React Flow overrides */
+.react-flow__renderer { background: var(--color-canvas-bg) !important; }
+.react-flow__background { background: var(--color-canvas-bg) !important; }
+
+.react-flow__controls {
+  background: #111 !important;
+  border: 1px solid #222 !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5) !important;
+}
+.react-flow__controls-button {
+  background: transparent !important;
+  border: none !important;
+  border-bottom: 1px solid #222 !important;
+  color: #888 !important;
+  fill: #888 !important;
+}
+.react-flow__controls-button:hover {
+  background: #1a1a1a !important;
+  color: #76b900 !important;
+  fill: #76b900 !important;
+}
+
+.react-flow__minimap {
+  background: #111 !important;
+  border: 1px solid #222 !important;
+  border-radius: 8px !important;
+}
+
+.react-flow__edge-path {
+  stroke-width: 1.5;
+}
+
+.react-flow__handle {
+  width: 8px !important;
+  height: 8px !important;
+  background: #333 !important;
+  border: 2px solid #555 !important;
+  border-radius: 50% !important;
+  transition: all 100ms ease;
+}
+.react-flow__handle:hover,
+.react-flow__handle-connecting {
+  background: #76b900 !important;
+  border-color: #76b900 !important;
+  transform: scale(1.4);
+}
+
+.react-flow__node.selected > div {
+  outline: 2px solid #76b900 !important;
+  outline-offset: 2px;
+}
+
+/* Node resizer */
+.react-flow__resize-control.handle {
+  background: #76b900 !important;
+  border-color: #111 !important;
+  width: 8px !important;
+  height: 8px !important;
+}

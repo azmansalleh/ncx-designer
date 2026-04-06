@@ -1,0 +1,95 @@
+id: security
+label: Security
+icon: Shield
+layer: software
+items:
+  - id: cert-manager
+    label: Cert Manager
+    description: Kubernetes TLS certificate lifecycle management
+    icon: Lock
+    colorToken: security
+    defaultWidth: 180
+    defaultHeight: 75
+    tags: [cert, tls, security, certificates]
+    metadata:
+      version: ""
+      issuer: Let's Encrypt
+
+  - id: opa-gatekeeper
+    label: OPA Gatekeeper
+    description: Policy enforcement for Kubernetes (Open Policy Agent)
+    icon: ShieldAlert
+    colorToken: security
+    defaultWidth: 190
+    defaultHeight: 80
+    tags: [opa, policy, gatekeeper, security]
+    metadata:
+      version: ""
+
+  - id: falco
+    label: Falco
+    description: Runtime security and threat detection
+    icon: AlertTriangle
+    colorToken: security
+    defaultWidth: 170
+    defaultHeight: 75
+    tags: [falco, runtime, security, threat]
+    metadata:
+      version: ""
+
+  - id: vault
+    label: HashiCorp Vault
+    description: Secrets management and encryption
+    icon: KeyRound
+    colorToken: security
+    defaultWidth: 170
+    defaultHeight: 75
+    tags: [vault, secrets, encryption]
+    metadata:
+      version: ""
+      mode: HA
+
+  - id: rbac
+    label: RBAC / IAM
+    description: Role-based access control boundary
+    icon: Users
+    colorToken: security
+    defaultWidth: 160
+    defaultHeight: 70
+    tags: [rbac, iam, access, security]
+    metadata:
+      provider: Kubernetes RBAC
+
+  - id: network-policy
+    label: Network Policy
+    description: Kubernetes NetworkPolicy rules
+    icon: Filter
+    colorToken: security
+    defaultWidth: 180
+    defaultHeight: 75
+    tags: [network, policy, security, firewall]
+    metadata:
+      policyType: Ingress/Egress
+
+  - id: image-scanner
+    label: Image Scanner
+    description: Container image vulnerability scanning
+    icon: ScanLine
+    colorToken: security
+    defaultWidth: 180
+    defaultHeight: 75
+    tags: [scan, vulnerability, container, security]
+    metadata:
+      tool: Trivy
+      severity: HIGH,CRITICAL
+
+  - id: mtls
+    label: mTLS / Service Mesh
+    description: Mutual TLS and service-to-service encryption
+    icon: ShieldCheck
+    colorToken: security
+    defaultWidth: 180
+    defaultHeight: 75
+    tags: [mtls, service-mesh, istio, security]
+    metadata:
+      provider: Istio

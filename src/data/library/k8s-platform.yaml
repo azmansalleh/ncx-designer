@@ -1,0 +1,182 @@
+id: k8s-platform
+label: Kubernetes Platform
+icon: Box
+layer: platform
+items:
+  - id: k8s-cluster
+    label: Kubernetes Cluster
+    description: Production Kubernetes cluster
+    icon: Boxes
+    colorToken: k8s
+    defaultWidth: 220
+    defaultHeight: 90
+    tags: [kubernetes, cluster]
+    metadata:
+      version: "1.31"
+      nodeCount: "10"
+      cni: Calico
+
+  - id: kai-scheduler
+    label: KAI Scheduler
+    description: NVIDIA KAI GPU-aware batch scheduler
+    icon: Zap
+    colorToken: gpu
+    defaultWidth: 180
+    defaultHeight: 80
+    tags: [scheduler, gpu, kai]
+    metadata:
+      queuePolicy: Fairshare
+      fractionalGPU: "true"
+      version: ""
+
+  - id: gpu-operator
+    label: GPU Operator
+    description: NVIDIA GPU Operator for Kubernetes
+    icon: Settings2
+    colorToken: gpu
+    defaultWidth: 180
+    defaultHeight: 80
+    tags: [gpu, operator, kubernetes]
+    metadata:
+      version: ""
+      migEnabled: "false"
+      driverVersion: ""
+
+  - id: network-operator
+    label: Network Operator
+    description: NVIDIA Network Operator (SR-IOV, RDMA)
+    icon: Network
+    colorToken: network
+    defaultWidth: 180
+    defaultHeight: 80
+    tags: [network, operator, sriov, rdma]
+    metadata:
+      version: ""
+
+  - id: doca-platform
+    label: DOCA Platform Framework
+    description: NVIDIA DOCA DPF for BlueField management
+    icon: Layers
+    colorToken: security
+    defaultWidth: 180
+    defaultHeight: 80
+    tags: [doca, dpf, bluefield]
+    metadata:
+      version: ""
+
+  - id: ncx-infra-controller
+    label: NCX Infra Controller
+    description: NVIDIA NCX infrastructure lifecycle controller
+    icon: Terminal
+    colorToken: default
+    defaultWidth: 200
+    defaultHeight: 80
+    tags: [ncx, controller]
+    metadata:
+      version: ""
+
+  - id: project-gpud
+    label: Project GPUd
+    description: GPU health, diagnostics and device management
+    icon: Activity
+    colorToken: monitoring
+    defaultWidth: 180
+    defaultHeight: 80
+    tags: [gpu, health, diagnostics]
+    metadata:
+      version: ""
+
+  - id: k8s-deployment
+    label: Deployment
+    description: Kubernetes Deployment workload
+    icon: Box
+    colorToken: k8s
+    defaultWidth: 160
+    defaultHeight: 70
+    tags: [kubernetes, workload]
+    metadata:
+      replicas: "1"
+      namespace: default
+
+  - id: k8s-daemonset
+    label: DaemonSet
+    description: Kubernetes DaemonSet (runs on every node)
+    icon: Copy
+    colorToken: k8s
+    defaultWidth: 160
+    defaultHeight: 70
+    tags: [kubernetes, daemonset]
+    metadata:
+      namespace: default
+
+  - id: k8s-statefulset
+    label: StatefulSet
+    description: Kubernetes StatefulSet for stateful workloads
+    icon: Layers
+    colorToken: k8s
+    defaultWidth: 160
+    defaultHeight: 70
+    tags: [kubernetes, statefulset]
+    metadata:
+      replicas: "1"
+      namespace: default
+
+  - id: k8s-service
+    label: Service
+    description: Kubernetes Service (ClusterIP / LoadBalancer)
+    icon: Globe
+    colorToken: k8s
+    defaultWidth: 160
+    defaultHeight: 70
+    tags: [kubernetes, service, networking]
+    metadata:
+      type: ClusterIP
+      port: "80"
+      namespace: default
+
+  - id: k8s-namespace
+    label: Namespace
+    description: Kubernetes Namespace / team boundary
+    icon: FolderOpen
+    colorToken: k8s
+    defaultWidth: 160
+    defaultHeight: 70
+    tags: [kubernetes, namespace]
+    metadata:
+      name: ""
+
+  - id: k8s-pvc
+    label: PersistentVolumeClaim
+    description: Kubernetes persistent storage claim
+    icon: HardDrive
+    colorToken: storage
+    defaultWidth: 180
+    defaultHeight: 70
+    tags: [kubernetes, storage, pvc]
+    metadata:
+      storageClass: ""
+      size: 10Gi
+
+  - id: k8s-configmap
+    label: ConfigMap / Secret
+    description: Kubernetes configuration or secret resource
+    icon: FileText
+    colorToken: default
+    defaultWidth: 160
+    defaultHeight: 70
+    tags: [kubernetes, config, secret]
+    metadata:
+      type: ConfigMap
+      namespace: default
+
+  - id: ingress-controller
+    label: Ingress Controller
+    description: Kubernetes Ingress / API Gateway
+    icon: ArrowRightLeft
+    colorToken: network
+    defaultWidth: 180
+    defaultHeight: 80
+    tags: [kubernetes, ingress, gateway]
+    metadata:
+      class: nginx
+      tlsEnabled: "true"

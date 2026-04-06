@@ -1,0 +1,65 @@
+id: storage
+label: Storage
+icon: Database
+layer: infrastructure
+items:
+  - id: nfs-server
+    label: NFS Server
+    description: Network File System shared storage
+    icon: FolderSync
+    colorToken: storage
+    defaultWidth: 170
+    defaultHeight: 75
+    tags: [nfs, storage, shared]
+    metadata:
+      capacityTB: "100"
+      path: /exports
+
+  - id: ceph
+    label: Ceph Cluster
+    description: Distributed object/block/file storage
+    icon: Server
+    colorToken: storage
+    defaultWidth: 170
+    defaultHeight: 75
+    tags: [ceph, storage, distributed]
+    metadata:
+      version: ""
+      replicationFactor: "3"
+
+  - id: s3-object-store
+    label: S3 Object Store
+    description: S3-compatible object storage (MinIO / AWS)
+    icon: Archive
+    colorToken: storage
+    defaultWidth: 180
+    defaultHeight: 75
+    tags: [s3, object, storage, minio]
+    metadata:
+      provider: MinIO
+      buckets: ""
+
+  - id: persistent-volume
+    label: PersistentVolume
+    description: Kubernetes PersistentVolume resource
+    icon: HardDrive
+    colorToken: storage
+    defaultWidth: 170
+    defaultHeight: 70
+    tags: [pv, kubernetes, storage]
+    metadata:
+      storageClass: ""
+      size: 100Gi
+      accessMode: ReadWriteMany
+
+  - id: gpfs
+    label: GPFS / WEKA
+    description: High-performance parallel file system
+    icon: Gauge
+    colorToken: storage
+    defaultWidth: 180
+    defaultHeight: 75
+    tags: [gpfs, weka, parallel, hpc, storage]
+    metadata:
+      vendor: WEKA
+      throughputGBs: ""

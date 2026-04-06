@@ -1,0 +1,10 @@
+version: "1.0.0"
+categories:
+  - infrastructure
+  - k8s-platform
+  - inference
+  - observability
+  - security
+  - networking
+  - storage
+  - applications

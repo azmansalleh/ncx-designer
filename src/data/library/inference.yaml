@@ -1,0 +1,153 @@
+id: inference
+label: Inference & AI Frameworks
+icon: Sparkles
+layer: software
+items:
+  - id: nim-llm
+    label: NIM — LLM
+    description: NVIDIA Inference Microservice for large language models
+    icon: MessageSquare
+    colorToken: nim
+    defaultWidth: 190
+    defaultHeight: 85
+    tags: [nim, llm, inference]
+    metadata:
+      modelName: llama-3-8b
+      endpointType: REST
+      scalingMode: NVCF
+
+  - id: nim-vision
+    label: NIM — Vision
+    description: NVIDIA Inference Microservice for vision/multimodal models
+    icon: Eye
+    colorToken: nim
+    defaultWidth: 190
+    defaultHeight: 85
+    tags: [nim, vision, inference]
+    metadata:
+      modelName: ""
+      endpointType: REST
+
+  - id: nim-embedding
+    label: NIM — Embedding
+    description: NVIDIA Inference Microservice for text embeddings
+    icon: Braces
+    colorToken: nim
+    defaultWidth: 190
+    defaultHeight: 85
+    tags: [nim, embedding, inference]
+    metadata:
+      modelName: nv-embed-v2
+      endpointType: REST
+      dimensions: "1024"
+
+  - id: nim-rerank
+    label: NIM — Reranker
+    description: NVIDIA Inference Microservice for reranking
+    icon: ArrowUpDown
+    colorToken: nim
+    defaultWidth: 190
+    defaultHeight: 85
+    tags: [nim, rerank, inference]
+    metadata:
+      modelName: ""
+      endpointType: REST
+
+  - id: triton
+    label: Triton Inference Server
+    description: NVIDIA Triton — high-performance model serving
+    icon: Zap
+    colorToken: inference
+    defaultWidth: 190
+    defaultHeight: 85
+    tags: [triton, inference, serving]
+    metadata:
+      backend: tensorrt
+      batchSize: "1"
+      gpusPerInstance: "1"
+
+  - id: vllm
+    label: vLLM
+    description: High-throughput LLM serving with PagedAttention
+    icon: Wind
+    colorToken: inference
+    defaultWidth: 180
+    defaultHeight: 80
+    tags: [vllm, llm, inference]
+    metadata:
+      model: ""
+      gpuMemoryUtilization: "0.9"
+      tensorParallelism: "1"
+
+  - id: dynamo
+    label: NVIDIA Dynamo
+    description: Distributed inference and routing framework
+    icon: GitBranch
+    colorToken: nim
+    defaultWidth: 190
+    defaultHeight: 85
+    tags: [dynamo, inference, routing]
+    metadata:
+      routingMode: round-robin
+      version: ""
+
+  - id: nvcf
+    label: NVCF
+    description: NVIDIA Cloud Functions — serverless GPU inference
+    icon: Cloud
+    colorToken: nim
+    defaultWidth: 190
+    defaultHeight: 85
+    tags: [nvcf, serverless, inference]
+    metadata:
+      scalingPolicy: auto
+      region: ""
+
+  - id: grove
+    label: Grove
+    description: NVIDIA Grove — inference auto-scaling engine
+    icon: TrendingUp
+    colorToken: nim
+    defaultWidth: 180
+    defaultHeight: 80
+    tags: [grove, autoscaling, inference]
+    metadata:
+      minReplicas: "1"
+      maxReplicas: "10"
+
+  - id: training-job
+    label: Training Job
+    description: GPU distributed training workload
+    icon: Dumbbell
+    colorToken: gpu
+    defaultWidth: 190
+    defaultHeight: 85
+    tags: [training, gpu, workload]
+    metadata:
+      framework: PyTorch
+      gpuRequest: "8"
+      nodes: "1"
+
+  - id: vector-db
+    label: Vector Database
+    description: Vector store for RAG and embedding retrieval
+    icon: Database
+    colorToken: storage
+    defaultWidth: 180
+    defaultHeight: 80
+    tags: [vector, database, rag]
+    metadata:
+      vendor: Milvus
+      dimensions: "1024"
+
+  - id: jupyter
+    label: Jupyter Notebook
+    description: Interactive notebook environment
+    icon: BookOpen
+    colorToken: default
+    defaultWidth: 170
+    defaultHeight: 75
+    tags: [jupyter, notebook, development]
+    metadata:
+      gpuRequest: "1"
+      image: ""

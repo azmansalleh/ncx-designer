@@ -1,0 +1,94 @@
+id: observability
+label: Observability
+icon: Activity
+layer: software
+items:
+  - id: prometheus
+    label: Prometheus
+    description: Metrics collection and alerting
+    icon: BarChart2
+    colorToken: monitoring
+    defaultWidth: 170
+    defaultHeight: 75
+    tags: [prometheus, metrics, monitoring]
+    metadata:
+      scrapeInterval: 15s
+      retention: 15d
+
+  - id: grafana
+    label: Grafana
+    description: Metrics visualization and dashboards
+    icon: LineChart
+    colorToken: monitoring
+    defaultWidth: 170
+    defaultHeight: 75
+    tags: [grafana, dashboards, visualization]
+    metadata:
+      version: ""
+
+  - id: nvsentinel
+    label: NVSentinel
+    description: NVIDIA GPU observability, alerting and policy
+    icon: ShieldCheck
+    colorToken: monitoring
+    defaultWidth: 190
+    defaultHeight: 80
+    tags: [nvsentinel, gpu, observability, nvidia]
+    metadata:
+      version: ""
+
+  - id: fleet-intelligence
+    label: Fleet Intelligence
+    description: NVIDIA fleet-wide GPU health and analytics
+    icon: Radar
+    colorToken: monitoring
+    defaultWidth: 190
+    defaultHeight: 80
+    tags: [fleet, gpu, analytics, nvidia]
+    metadata:
+      version: ""
+
+  - id: opentelemetry
+    label: OpenTelemetry Collector
+    description: Vendor-neutral telemetry pipeline
+    icon: Radio
+    colorToken: monitoring
+    defaultWidth: 190
+    defaultHeight: 80
+    tags: [otel, telemetry, tracing]
+    metadata:
+      version: ""
+
+  - id: loki
+    label: Loki
+    description: Log aggregation system
+    icon: ScrollText
+    colorToken: monitoring
+    defaultWidth: 160
+    defaultHeight: 70
+    tags: [loki, logs, observability]
+    metadata:
+      retention: 30d
+
+  - id: jaeger
+    label: Jaeger
+    description: Distributed tracing
+    icon: GitFork
+    colorToken: monitoring
+    defaultWidth: 160
+    defaultHeight: 70
+    tags: [jaeger, tracing, distributed]
+    metadata:
+      version: ""
+
+  - id: dcgm-exporter
+    label: DCGM Exporter
+    description: NVIDIA DCGM GPU metrics exporter for Prometheus
+    icon: Gauge
+    colorToken: gpu
+    defaultWidth: 180
+    defaultHeight: 75
+    tags: [dcgm, gpu, metrics, prometheus]
+    metadata:
+      version: ""
+      pollingInterval: "5s"
